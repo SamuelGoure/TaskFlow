@@ -1,0 +1,20 @@
+{
+  "categories": ["Work", "Studies", "Personal", "Health", "Home"],
+  "tasks": [
+    {"title": "Prepare sprint review", "description": "Collect demo screenshots and list the finished user stories.", "priority": "HIGH", "isCompleted": false, "category": "Work", "createdAt": "2026-11-18T09:00:00Z"},
+    {"title": "Answer client emails", "description": "Reply to the three pending questions about the delivery date.", "priority": "MEDIUM", "isCompleted": true, "category": "Work", "createdAt": "2026-11-19T08:30:00Z"},
+    {"title": "Update CV", "description": "Add the latest internship and the Android projects.", "priority": "LOW", "isCompleted": false, "category": "Work", "createdAt": "2026-11-20T17:45:00Z"},
+    {"title": "Review Room relationships", "description": "Re-read the course notes on @Relation, foreign keys and transactions.", "priority": "HIGH", "isCompleted": false, "category": "Studies", "createdAt": "2026-11-21T10:00:00Z"},
+    {"title": "Practice Kotlin Flow", "description": "Write small examples with map, combine and stateIn.", "priority": "MEDIUM", "isCompleted": true, "category": "Studies", "createdAt": "2026-11-22T14:15:00Z"},
+    {"title": "Read Espresso documentation", "description": "Focus on ViewMatchers, ViewActions and ViewAssertions.", "priority": "LOW", "isCompleted": false, "category": "Studies", "createdAt": "2026-11-23T16:00:00Z"},
+    {"title": "Call grandmother", "description": "Sunday afternoon call.", "priority": "MEDIUM", "isCompleted": false, "category": "Personal", "createdAt": "2026-11-24T12:00:00Z"},
+    {"title": "Book train tickets", "description": "Paris to Lyon for the holidays, check student discounts.", "priority": "HIGH", "isCompleted": false, "category": "Personal", "createdAt": "2026-11-25T19:20:00Z"},
+    {"title": "Go for a 5 km run", "description": "Easy pace around the park.", "priority": "LOW", "isCompleted": true, "category": "Health", "createdAt": "2026-11-26T07:00:00Z"},
+    {"title": "Dentist appointment", "description": "Annual check-up, bring the insurance card.", "priority": "MEDIUM", "isCompleted": false, "category": "Health", "createdAt": "2026-11-27T11:30:00Z"},
+    {"title": "Grocery shopping", "description": "Vegetables, rice, eggs, coffee and dish soap.", "priority": "MEDIUM", "isCompleted": false, "category": "Home", "createdAt": "2026-11-28T18:00:00Z"},
+    {"title": "Fix the kitchen light", "description": "Buy an E27 LED bulb and replace it.", "priority": "LOW", "isCompleted": false, "category": "Home", "createdAt": "2026-11-29T20:10:00Z"},
+    {"title": "", "description": "Invalid record: empty title, must be rejected by validation.", "priority": "HIGH", "isCompleted": false, "category": "Work", "createdAt": "2026-11-30T09:00:00Z"},
+    {"title": "Invalid priority example", "description": "Invalid record: URGENT is not an allowed priority.", "priority": "URGENT", "isCompleted": false, "category": "Work", "createdAt": "2026-11-30T09:05:00Z"},
+    {"title": "Prepare sprint review", "description": "Invalid record: duplicated title in the file.", "priority": "HIGH", "isCompleted": false, "category": "Work", "createdAt": "2026-11-30T09:10:00Z"}
+  ]
+}
