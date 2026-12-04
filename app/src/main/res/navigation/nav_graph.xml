@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/taskListFragment">
+
+    <fragment
+        android:id="@+id/taskListFragment"
+        android:name="com.estiam.taskflow.ui.tasks.TaskListFragment"
+        android:label="@string/nav_tasks">
+        <action
+            android:id="@+id/action_taskList_to_taskEdit"
+            app:destination="@id/taskEditFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/taskEditFragment"
+        android:name="com.estiam.taskflow.ui.edit.TaskEditFragment"
+        android:label="@string/title_edit_task">
+        <argument
+            android:name="taskId"
+            android:defaultValue="-1L"
+            app:argType="long" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/categoriesFragment"
+        android:name="com.estiam.taskflow.ui.categories.CategoriesFragment"
+        android:label="@string/nav_categories" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.estiam.taskflow.ui.settings.SettingsFragment"
+        android:label="@string/nav_settings" />
+</navigation>

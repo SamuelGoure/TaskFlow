@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TaskFlow</string>
+
+    <!-- Navigation -->
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_settings">Settings</string>
+    <string name="title_new_task">New task</string>
+    <string name="title_edit_task">Edit task</string>
+
+    <!-- Task list -->
+    <string name="search_hint">Search tasks</string>
+    <string name="filter_all">All</string>
+    <string name="filter_pending">Pending</string>
+    <string name="filter_completed">Done</string>
+    <string name="filter_all_categories">All categories</string>
+    <string name="add_task">Add task</string>
+    <string name="stats_title">Progress</string>
+    <string name="stats_progress">%1$d of %2$d tasks completed</string>
+    <string name="stats_percent">%1$d%%</string>
+    <string name="stats_detail">%1$d pending · %2$d high priority pending</string>
+    <string name="sort_info">Sorted by %1$s</string>
+    <string name="sort_info_hidden_completed">Sorted by %1$s · completed tasks hidden</string>
+    <string name="empty_no_tasks_title">No tasks yet</string>
+    <string name="empty_no_tasks_message">Create your first task to start organizing your day.</string>
+    <string name="empty_no_match_title">No matching tasks</string>
+    <string name="empty_no_match_message">Try another search, status or category filter.</string>
+    <string name="task_deleted">"%1$s" deleted</string>
+    <string name="undo">Undo</string>
+    <string name="uncategorized">No category</string>
+    <string name="cd_mark_completed">Mark %1$s as completed</string>
+
+    <!-- Priorities -->
+    <string name="priority_low">LOW</string>
+    <string name="priority_medium">MEDIUM</string>
+    <string name="priority_high">HIGH</string>
+
+    <!-- Task form -->
+    <string name="label_title">Title</string>
+    <string name="label_description">Description (optional)</string>
+    <string name="label_priority">Priority</string>
+    <string name="label_category">Category</string>
+    <string name="category_none">None</string>
+    <string name="label_completed">Completed</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="task_saved">Task saved</string>
+    <string name="task_not_found">This task no longer exists</string>
+    <string name="delete_task_title">Delete this task?</string>
+    <string name="delete_task_message">This action cannot be undone.</string>
+
+    <!-- Categories -->
+    <string name="new_category_hint">New category</string>
+    <string name="add">Add</string>
+    <string name="categories_empty">No categories. Add one above.</string>
+    <string name="delete_category_title">Delete "%1$s"?</string>
+    <string name="delete_category_message">Its tasks will be kept but will no longer have a category.</string>
+    <string name="cd_delete_category">Delete category %1$s</string>
+    <plurals name="category_task_count">
+        <item quantity="one">%1$d task · %2$d done</item>
+        <item quantity="other">%1$d tasks · %2$d done</item>
+    </plurals>
+
+    <!-- Settings -->
+    <string name="settings_sort_title">Sort tasks by</string>
+    <string name="sort_newest">newest first</string>
+    <string name="sort_oldest">oldest first</string>
+    <string name="sort_priority">priority (high first)</string>
+    <string name="sort_title">title (A–Z)</string>
+    <string name="settings_display_title">Display</string>
+    <string name="settings_show_completed">Show completed tasks</string>
+    <string name="settings_show_completed_summary">When disabled, completed tasks are hidden from the "All" filter.</string>
+    <string name="settings_saved_info">Settings are saved with DataStore and kept after restarting the app.</string>
+</resources>

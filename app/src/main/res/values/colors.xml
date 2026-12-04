@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#3F51B5</color>
+    <color name="brand_primary_dark">#B9C3FF</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_secondary">#00897B</color>
+    <color name="priority_high">#D32F2F</color>
+    <color name="priority_medium">#F57C00</color>
+    <color name="priority_low">#388E3C</color>
+    <color name="launcher_background">#3F51B5</color>
+</resources>
