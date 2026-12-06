@@ -1,5 +1,7 @@
 # TaskFlow – Personal Task Manager
 
+🎬 **Demo video (4:45):** https://youtu.be/3vjizPewLgE
+
 TaskFlow is a native Android application written in **Kotlin** that lets you organise personal tasks:
 create, edit and delete tasks, group them into categories, give them a priority, mark them as done,
 search and filter them, and follow your progress.
