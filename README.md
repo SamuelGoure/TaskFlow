@@ -250,3 +250,8 @@ Logcat tags used during development: `SeedImporter`, `TaskRepository`, `UserPref
 - Due dates and reminders (WorkManager notifications).
 - Paging 3 for very large lists.
 - Hilt for dependency injection instead of the manual `AppContainer`.
+
+---
+
+## 7. AI assistance
+This project was developed with the assistance of **Claude** (Anthropic), via Claude Code.
